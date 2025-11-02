@@ -1,4 +1,4 @@
-import movements from "./Movements";
+import movements from "./movements";
 
 function Rakirovka(isKing, rowDifference, cellDifference, oldRow, oldCell, newRow, newCell, board, color, hasKingMoved, hasRookMoved) {
    
