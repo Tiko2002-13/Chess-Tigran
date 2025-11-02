@@ -1,0 +1,28 @@
+.sides {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background-color: grey;
+    color: white;
+    border: 1px solid black;
+    border-radius: 1px;
+}
+
+.vertical {
+    flex-direction: column;
+    width: 2rem;
+    height: 51rem;
+    justify-content: space-evenly;
+    gap: 2rem;
+    padding: .5rem 0;
+}
+
+.horizontal {
+    flex-direction: row;
+    width: 49rem;
+    height: 2rem;
+    padding: 0 0.5rem;
+}
